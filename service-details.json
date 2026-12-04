@@ -1,9 +1,9 @@
 {
-  "date": "11/15/2026",
+  "date": "12/6/2026",
   "details": {
-    "openingScripture": "Psalm 66:16-20",
-    "callToWorship": "This Is the Day #359",
-    "fellowshipSong": "I Am Resolved #301",
+    "openingScripture": "Matthew 28:19",
+    "callToWorship": "Shall We Gather at the River #518",
+    "fellowshipSong": "It Came upon the Midnight Clear #093",
     "songTypeEnum": { 
       "exultation": "Song of Exultation",
       "adoration": "Song of Adoration",
@@ -17,9 +17,9 @@
     },
     "responsiveReading": "none this week",
     "thirdSongType": "adoration",
-    "thirdSong": "Count Your Blessings #644",
-    "fourthSongType": "preparation",
-    "fourthSong": "We'll Work Till Jesus Comes #608",
+    "thirdSong": "Angels We Have Heard on High #100",
+    "fourthSongType": "none",
+    "fourthSong": "",
     "specialMusic": {
       "isScheduled": false,
       "provider": "N/A",
@@ -34,15 +34,15 @@
     },
     "sermonTitle": "Guest Preacher: Tony Hall",
     "sermonText": "N/A",
-    "songOfResponse": "Turn Your Eyes Upon Jesus #320",
+    "songOfResponse": "Whiter Than Snow #325",
     "theLordsSupper": false,
     "closing": "Prayer",
     "announcements": {
       "isPopulated": true,
       "list": [
-        "We will hold our church Thanksgiving meal on Sunday, November 22, following the morning service. The church will provide the meat and sides, so please bring desserts.",
-        "The Christmas Card Drive for the Lottie Moon Christmas Offering begins next week. We need the cards by Wednesday, December 16; they can be given to Mike, Brian, or Butch. We ask for a $100 donation to the LMCO if you want to place a greeting on the screen. Please email image files (not screenshots) to greeting@manchesterbaptistchurch.org by December 1.",
-        "Our quarterly business meeting is Sunday, December 6."
+        "The Christmas Card Drive for the Lottie Moon Christmas Offering has begun. We need the cards by Wednesday, December 16; they can be given to Mike, Brian, or Butch. We ask for a $100 donation to the LMCO if you want to place a greeting on the screen. Please email image files (not screenshots) to greeting@manchesterbaptistchurch.org. Our offering goal is $2,500.",
+        "Our quarterly business meeting is today following the service.",
+        "The Women’s Christmas Party will be Monday, December 7th at 6:00 PM at Ann Deaton’s garage. Please bring your favorite appetizer/dessert and a Christmas decor item for the exchange. All women are invited to come!"
       ],
     "fighterVerse": {
       "week": "September 20, 2026",
