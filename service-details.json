@@ -1,9 +1,9 @@
 {
-  "date": "12/6/2026",
+  "date": "12/13/2026",
   "details": {
-    "openingScripture": "Matthew 28:19",
-    "callToWorship": "Shall We Gather at the River #518",
-    "fellowshipSong": "It Came upon the Midnight Clear #093",
+    "openingScripture": "Isaiah 9:6-7",
+    "callToWorship": "Infant Holy, Infant Lowly #106",
+    "fellowshipSong": "Good Christian Men, Rejoice #096",
     "songTypeEnum": { 
       "exultation": "Song of Exultation",
       "adoration": "Song of Adoration",
@@ -17,7 +17,7 @@
     },
     "responsiveReading": "none this week",
     "thirdSongType": "adoration",
-    "thirdSong": "Angels We Have Heard on High #100",
+    "thirdSong": "O Come, All Ye Faithful #100",
     "fourthSongType": "none",
     "fourthSong": "",
     "specialMusic": {
@@ -32,17 +32,16 @@
       "title": "Sermon Title",
       "text": "Sermon Text"
     },
-    "sermonTitle": "Guest Preacher: Tony Hall",
+    "sermonTitle": "Guest Preacher: Joseph Ellis",
     "sermonText": "N/A",
-    "songOfResponse": "Whiter Than Snow #325",
-    "theLordsSupper": false,
+    "songOfResponse": "The First Nowell #085",
+    "theLordsSupper": true,
     "closing": "Prayer",
     "announcements": {
       "isPopulated": true,
       "list": [
-        "The Christmas Card Drive for the Lottie Moon Christmas Offering has begun. We need the cards by Wednesday, December 16; they can be given to Mike, Brian, or Butch. We ask for a $100 donation to the LMCO if you want to place a greeting on the screen. Please email image files (not screenshots) to greeting@manchesterbaptistchurch.org. Our offering goal is $2,500.",
-        "Our quarterly business meeting is today following the service.",
-        "The Women’s Christmas Party will be Monday, December 7th at 6:00 PM at Ann Deaton’s garage. Please bring your favorite appetizer/dessert and a Christmas decor item for the exchange. All women are invited to come!"
+        "The Christmas Card Drive for the Lottie Moon Christmas Offering has begun. We need the cards by Wednesday, December 16; they can be given to Mike, Brian, or Butch.",
+        "We are gauging interest in going caroling on Wednesday, December 23. Please let Fred Rogers or Ryan Cornett know if you would like to take part."
       ],
     "fighterVerse": {
       "week": "September 20, 2026",
