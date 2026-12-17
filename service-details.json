@@ -1,9 +1,9 @@
 {
-  "date": "12/13/2026",
+  "date": "12/20/2026",
   "details": {
-    "openingScripture": "Isaiah 9:6-7",
-    "callToWorship": "Infant Holy, Infant Lowly #106",
-    "fellowshipSong": "Good Christian Men, Rejoice #096",
+    "openingScripture": "Luke 2:1-14",
+    "callToWorship": "Go, Tell It on the Mountain #095",
+    "fellowshipSong": "O Little Town of Bethlehem #086",
     "songTypeEnum": { 
       "exultation": "Song of Exultation",
       "adoration": "Song of Adoration",
@@ -17,9 +17,9 @@
     },
     "responsiveReading": "none this week",
     "thirdSongType": "adoration",
-    "thirdSong": "O Come, All Ye Faithful #100",
-    "fourthSongType": "none",
-    "fourthSong": "",
+    "thirdSong": "Joy to the World #087",
+    "fourthSongType": "preparation",
+    "fourthSong": "Hark! The Herald Angels Sing #088",
     "specialMusic": {
       "isScheduled": false,
       "provider": "N/A",
@@ -32,16 +32,17 @@
       "title": "Sermon Title",
       "text": "Sermon Text"
     },
-    "sermonTitle": "Guest Preacher: Joseph Ellis",
+    "sermonTitle": "Guest Preacher: Matthew Brian",
     "sermonText": "N/A",
-    "songOfResponse": "The First Nowell #085",
-    "theLordsSupper": true,
+    "songOfResponse": "Silent Night, Holy Night #091",
+    "theLordsSupper": false,
     "closing": "Prayer",
     "announcements": {
       "isPopulated": true,
       "list": [
-        "The Christmas Card Drive for the Lottie Moon Christmas Offering has begun. We need the cards by Wednesday, December 16; they can be given to Mike, Brian, or Butch.",
-        "We are gauging interest in going caroling on Wednesday, December 23. Please let Fred Rogers or Ryan Cornett know if you would like to take part."
+        "We currently have $690 for the Lottie Moon Christmas Offering. The goal is $2,500.",
+        "We are gauging interest in going caroling on Wednesday, December 23. Please let Fred Rogers or Ryan Cornett know if you would like to take part.",
+        "We need Sunday School teachers for grades 1-6, another bus driver and monitor to share the labor on Wednesday evenings, and additional livestream & slideshow volunteers."
       ],
     "fighterVerse": {
       "week": "September 20, 2026",
